@@ -1,4 +1,4 @@
-# S.U.P.E.R.M.A.N. 5.1.x
+# S.U.P.E.R.M.A.N. - 5.1.x
 
 ### Software Update Policy Enforcement (with) Recursive Messaging And Notification
 
